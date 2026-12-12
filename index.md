@@ -83,7 +83,6 @@
   </div>
 
   <nav class="nav-menu">
-    <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
     <a href="#software">Demos</a>
     <a href="#publications">Publications</a>
@@ -151,25 +150,9 @@ I am an AI and Machine Learning Researcher with a Ph.D. in <a href="https://dott
 </p>
 
 <p style="text-align: justify;">
-Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">SFI MediaFutures</a> (University of Bergen, Norway). I have developed and deployed AI systems in research projects funded by the EU and the Research Council of Norway, working with industry partners and international research teams. My experience covers the full pipeline, from data collection and AI model development to validation and cloud deployment. I enjoy working with people from different backgrounds and finding practical ways to solve real problems using AI.
+Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">SFI MediaFutures</a> (University of Bergen, Norway). I have developed and deployed AI systems in research projects funded by the EU and the Research Council of Norway, working with industry partners and international research teams. My experience covers the full pipeline, from data collection and AI model development to validation and cloud deployment.
 </p>
 
-                <hr>
-                <h3 id="experience">Experience</h3>
-                <ul>
-                  <li><strong>Postdoc / AI Researcher</strong>, SFI MediaFutures, University of Bergen, Norway &nbsp;|&nbsp; Jan 2024 – Present</li>
-                  <li><strong>AI Research Intern</strong>, Amedia AS, Oslo, Norway &nbsp;|&nbsp; Nov 2025 – Jun 2026</li>
-                  <li><strong>AI Intern</strong>, TV 2 AS, Bergen, Norway &nbsp;|&nbsp; Oct 2024 – Jun 2025</li>
-                  <li><strong>Machine Learning Researcher</strong>, Norwegian University of Science and Technology (NTNU), Gjøvik, Norway &nbsp;|&nbsp; Mar 2022 – Jan 2024</li>
-                  <li><strong>Assistant Professor</strong>, Bahir Dar University, Ethiopia &nbsp;|&nbsp; Jan 2021 – Feb 2022</li>
-                  <li><strong>Visiting Researcher</strong>, Wroclaw University of Economics and Business, Poland &nbsp;|&nbsp; Apr 2020 – Jul 2020</li>
-                  <li><strong>Lecturer</strong>, Bahir Dar University, Ethiopia &nbsp;|&nbsp; Dec 2014 – Nov 2017</li>
-                </ul>
-
-                <h4>Education</h4>
-                <ul>
-                  <li><strong>Ph.D. in Modeling and Data Science</strong>, University of Torino, Italy &nbsp;|&nbsp; Nov 2017 – Dec 2020</li>
-                </ul>
 
                 <hr>
                 <h3 id="projects">Selected Research Projects</h3>
@@ -184,7 +167,7 @@ Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">
 
                 <p><strong>ADRIATIC — Intelligent Computer Vision</strong><br>
                 Developed image enhancement and deep learning-based object detection pipelines for underwater environments.<br>
-                <em>Computer Vision · Image Processing · Deep Learning · YOLO</em> · <a href="https://agile.ro/adriaticc/" target="_blank">[Project website]</a></p>
+                <em>Computer Vision · Image Processing · Deep Learning · YOLO</em> · <a href="https://beiaro.eu/adriatic/" target="_blank">[Project website]</a></p>
 
 
                <hr>
@@ -198,9 +181,9 @@ Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">
                 Deep learning framework that turns raw news footage into short clips and summaries of selectable length, with automatic edit decision lists (EDLs), a GUI and a REST API.<br>
                 <em>Video Understanding · Generative Models (GAN) · Attention · Contrastive Learning</em> · <a href="https://github.com/AdaneNT/AI-Video-Clipping-" target="_blank">[Code]</a></p>
 
-                <p><strong>Sensor-Fusion Activity Recognition</strong> <em>(healthcare application)</em><br>
-                Sensor fusion and deep learning for human activity and gait recognition from wearable sensor data, deployed as a cloud service for neurological patient monitoring.<br>
-                <em>Sensor Fusion · Deep Learning · Docker · REST APIs</em> · <a href="https://alameda.catalink.eu/ga_ntnu.html" target="_blank">[Toolkit website]</a></p>
+                <p><strong>Machine Learning–Based Gait Analysis Toolkit</strong> <em>(healthcare application)</em><br>
+                Machine learning module that recognises daily activities (walking, jogging, stairs, sitting, standing) from wearable accelerometer data, packaged as Docker containers with a REST API in the ALAMEDA AI toolkit.<br>
+                <em>Machine Learning · Activity Recognition · Docker · REST APIs</em> · <a href="https://alameda.catalink.eu/ga_ntnu.html" target="_blank">[Toolkit website]</a></p>
 
                <hr>
                <h3 id="publications">Selected Publications</h3>
@@ -295,8 +278,8 @@ Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">
 
 <h4>Editorial Service</h4>
 <ul>
-  <li>Guest Editor, <em>Discover Computing</em> (Springer Nature), topical collection <em>Temporal Video Understanding and Grounding in the Era of Multimodal Large Language Models</em>, 2026–present</li>
   <li>Area Chair, ACM International Conference on Multimedia (ACM MM), 2026</li>
+  <li>Guest Editor, <em>Discover Computing</em> (Springer Nature), topical collection <em>Temporal Video Understanding and Grounding in the Era of Multimodal Large Language Models</em>, 2026–present</li>
 </ul>
 
 <h4>Programme Committee &amp; Conference Reviewing</h4>
