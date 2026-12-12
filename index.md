@@ -164,11 +164,11 @@ Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">
                 <em>Multimodal AI · LLMs · Generative AI · Computer Vision</em> · <a href="https://mediafutures.no/" target="_blank">[Project website]</a></p>
 
                 <p><strong>ALAMEDA — AI for Healthcare</strong><br>
-                Developed cloud-based AI tools for gait and activity analysis, wearable sensor data processing and monitoring of neurological disorders.<br>
+                Developed cloud-based AI tools for gait and activity analysis, wearable sensor data processing and monitoring of neurological disorders, in collaboration with clinical and technical partners across Europe.<br>
                 <em>Sensor Fusion · Machine Learning · Docker · REST APIs</em> · <a href="https://alamedaproject.eu/" target="_blank">[Project website]</a></p>
 
                 <p><strong>ADRIATIC — Deep Learning for Computer Vision</strong><br>
-                Developed image enhancement and deep learning-based object detection pipelines for underwater environments.<br>
+                Developed image enhancement and deep learning-based object detection pipelines for underwater environments, in collaboration with international industry partners.<br>
                 <em>Computer Vision · Image Processing · Deep Learning · YOLO</em> · <a href="https://beiaro.eu/adriatic/" target="_blank">[Project website]</a></p>
 
 
