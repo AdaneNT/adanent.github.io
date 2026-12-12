@@ -34,11 +34,13 @@
   /* Basic layout for the menu */
   .nav-menu {
     display: flex;
-    gap: 20px;
+    flex-wrap: wrap;
+    gap: 8px 20px;
     font-family: Arial, sans-serif;
   }
 
   .nav-menu a {
+    white-space: nowrap;
     text-decoration: none;
     color: #333;
     font-weight: normal;
@@ -78,7 +80,7 @@
 </style>
 
 <header style="background-color: white; padding: 15px 40px; border-bottom: 1px solid #eaeaea; display: flex; justify-content: flex-start; align-items: center; font-family: Arial, sans-serif;">
-  <div style="font-size: 1.4em; font-weight: normal; font-family: 'Georgia', serif; color: #222; margin-right: 200px;">
+  <div style="font-size: 1.4em; font-weight: normal; font-family: 'Georgia', serif; color: #222; margin-right: 80px; white-space: nowrap;">
   <a href="#about" style="text-decoration: none; color: inherit;">Adane Nega Tarekegn</a>
   </div>
 
