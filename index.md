@@ -316,6 +316,7 @@ Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">
 <h4>Keynote and Invited Talks</h4>
 <ul>
   <li>Keynote speaker, 13th EAI International Conference on Advancements of Science and Technology (ICAST), <em>Intelligent Video Summarization and Multimodal Learning</em>, 2025</li>
+  <li>Invited research pitch, SFI MediaFutures Annual Conference, Bergen, 2025: multimodal video summarisation and automated news clip generation</li>
   <li>Invited talk, faculty seminar, <em>Learning from Imbalanced Multi-label Datasets</em>, Bahir Dar University, 2022</li>
   <li>Invited speaker, Artificial Intelligence Workshop &amp; Expo, Addis Ababa, Ethiopia, 2021</li>
   <li>Research results presented at consortium plenary meetings of the EU projects ALAMEDA (Horizon 2020) and ADRIATIC (MarTERA), 2022–2023</li>
