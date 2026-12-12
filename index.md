@@ -105,7 +105,7 @@
     <table>
         <tr>
          <!-- <td width="200px" valign="top" style="text-align: center; font-family: Arial, sans-serif;"> -->
-        <td width="200px" valign="top" style="text-align: center; font-family: Arial, sans-serif; padding-right: 40px;">
+        <td width="260px" valign="top" style="text-align: center; font-family: Arial, sans-serif; padding-right: 30px;">
 
             <img src="images/ad_self.jpg" width="140" style="border-radius: 50%; border: 4px solid #f0f0f0;" alt="Adane N. Tarekegn" />
           <div style="font-size: 16px; font-weight: bold; margin-top: 15px; margin-bottom: 5px; white-space: nowrap;"> Adane N. Tarekegn
@@ -165,7 +165,7 @@ Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">
                 Developed cloud-based AI tools for gait and activity analysis, wearable sensor data processing and monitoring of neurological disorders.<br>
                 <em>Sensor Fusion · Machine Learning · Docker · REST APIs</em> · <a href="https://alamedaproject.eu/" target="_blank">[Project website]</a></p>
 
-                <p><strong>ADRIATIC — Intelligent Computer Vision</strong><br>
+                <p><strong>ADRIATIC — Deep Learning for Computer Vision</strong><br>
                 Developed image enhancement and deep learning-based object detection pipelines for underwater environments.<br>
                 <em>Computer Vision · Image Processing · Deep Learning · YOLO</em> · <a href="https://beiaro.eu/adriatic/" target="_blank">[Project website]</a></p>
 
@@ -276,16 +276,16 @@ Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">
 
 <h3 id="reviewing">Reviewing</h3>
 
-<h4>Editorial Service</h4>
+<h4>Editorial &amp; Area Chair Roles</h4>
 <ul>
-  <li>Area Chair, ACM International Conference on Multimedia (ACM MM), 2026</li>
   <li>Guest Editor, <em>Discover Computing</em> (Springer Nature), topical collection <em>Temporal Video Understanding and Grounding in the Era of Multimodal Large Language Models</em>, 2026–present</li>
+  <li>Area Chair, ACM International Conference on Multimedia (ACM MM), 2026</li>
 </ul>
 
 <h4>Programme Committee &amp; Conference Reviewing</h4>
 <ul>
   <li>European Conference on Computer Vision (ECCV) Workshops, 2026</li>
-  <li>ACM International Conference on Multimedia (ACM MM), 2025</li>
+  <li>ACM International Conference on Multimedia (ACM MM), 2025–2026</li>
   <li>European Conference on Artificial Intelligence (ECAI), 2024–2025</li>
   <li>International Conference on Multimedia Modeling (MMM), 2026–2027</li>
   <li>International Conference on Artificial Neural Networks (ICANN), 2023</li>
