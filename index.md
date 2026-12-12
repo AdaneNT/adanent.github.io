@@ -330,11 +330,20 @@ Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">
 <p>I have supervised MSc theses on topics in <strong>Machine Learning</strong>, <strong>Artificial Intelligence</strong>, <strong>Deep Learning</strong>, and <strong>Data Science</strong>,  spanning diverse application domains.</p>
 
  <hr>
-            <h3 id="teaching">Teaching & Mentorship</h3>
+            <h3 id="teaching">Teaching</h3>
+                <h4>Undergraduate</h4>
                 <ul>
-                <li>MSc: <em>Deep Learning & Computer Vision</em> – University of Wollo</li>
-                <li>BSc (Seminar Leader):<em>AI Ethics</em> – University of Bergen</li>
-               <li>BSc/MSc:<em>Machine Learning</em>, <em>Programming</em>, <em>Human-Computer Interaction (HCI)</em> – Bahir Dar University</li>
+                <li>AI Ethics, seminar leader (University of Bergen)</li>
+                <li>Fundamentals of Artificial Intelligence (Bahir Dar University)</li>
+                <li>Programming in C++ (Bahir Dar University)</li>
+                <li>Computer Organization and Architecture (Bahir Dar University)</li>
+                </ul>
+                <h4>Graduate</h4>
+                <ul>
+                <li>Deep Learning &amp; Computer Vision (Wollo University, online)</li>
+                <li>Machine Learning (Bahir Dar University)</li>
+                </ul>
+                <ul>
                 <li><strong>Thesis Supervision:</strong> Machine Learning, Deep Learning, and Data Science projects, </li>
                 </ul>
             </td>
