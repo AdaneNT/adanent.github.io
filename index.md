@@ -84,7 +84,7 @@
 
   <nav class="nav-menu">
     <a href="#projects">Projects</a>
-    <a href="#software">Demos</a>
+    <a href="#software">Software &amp; Demos</a>
     <a href="#publications">Publications</a>
 
     <!-- Community Service with Submenu -->
@@ -110,7 +110,7 @@
             <img src="images/ad_self.jpg" width="140" style="border-radius: 50%; border: 4px solid #f0f0f0;" alt="Adane N. Tarekegn" />
           <div style="font-size: 16px; font-weight: bold; margin-top: 15px; margin-bottom: 5px; white-space: nowrap;"> Adane N. Tarekegn
           </div>
-          <div style="font-size: 14px; color: #222; margin-bottom: 3px;">AI &amp; Machine Learning Researcher</div>
+          <div style="font-size: 14px; color: #222; margin-bottom: 3px;">AI &amp; ML Researcher</div>
           <div style="font-size: 12px; color: #666; margin-bottom: 15px;">Multimodal AI · Computer Vision · Generative AI</div>
 
             <li style="margin-bottom: 20px; display: flex; align-items: center;">
@@ -146,7 +146,7 @@
     <td valign="top" style="padding-left: 40px;">
 <h3 id="about">About me</h3>
 <p style="text-align: justify;">
-I am an AI and Machine Learning Researcher with a Ph.D. in <a href="https://dottorato-mds.campusnet.unito.it/do/home.pl">Modeling and Data Science</a> and experience in developing end-to-end AI solutions that bridge the gap between research and real-world applications. My expertise spans machine learning, deep learning, generative AI, LLMs, multimodal learning and computer vision, with applications in healthcare and media.
+I am an AI and Machine Learning Researcher with a Ph.D. in <a href="https://dottorato-mds.campusnet.unito.it/do/home.pl">Modeling and Data Science</a> from the University of Torino, Italy, and experience in developing end-to-end AI solutions that bridge the gap between research and real-world applications. My expertise spans machine learning, deep learning, generative AI, LLMs, multimodal learning and computer vision, with applications in healthcare and media.
 </p>
 
 <p style="text-align: justify;">
@@ -171,11 +171,15 @@ Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">
 
 
                <hr>
-               <h3 id="software">AI Demos &amp; Software</h3>
+               <h3 id="software">Software &amp; Demos</h3>
 
                 <p><strong>CSAI-M — Cluster Validation Python Package</strong> <em>(open source)</em><br>
                 Python package for clustering stability assessment and model selection: label-free cluster validation and cluster-count selection.<br>
                 <em>Machine Learning · Unsupervised Learning · Python Packaging</em> · <a href="https://pypi.org/project/csai-m/" target="_blank">[PyPI]</a> <a href="https://github.com/AdaneNT/CSAI-M" target="_blank">[Code]</a></p>
+
+                <p><strong>LLM-Enhanced Video Temporal Grounding</strong><br>
+                An interactive multimodal AI system that retrieves relevant temporal segments from videos using natural-language queries. The system integrates LLM-based query enrichment with video–text understanding for moment retrieval.<br>
+                <em>Multimodal AI · LLMs · Video Understanding · Temporal Grounding</em> · Demo: to be released</p>
 
                 <p><strong>Video Summarisation and Automated Clip Generation</strong> <em>(media application)</em><br>
                 Deep learning framework that turns raw news footage into short clips and summaries of selectable length, with automatic edit decision lists (EDLs), a GUI and a REST API.<br>
@@ -331,20 +335,17 @@ Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">
 
  <hr>
             <h3 id="teaching">Teaching</h3>
-                <h4>Undergraduate</h4>
+                <h4>Undergraduate (BSc)</h4>
                 <ul>
                 <li>AI Ethics, seminar leader (University of Bergen)</li>
                 <li>Fundamentals of Artificial Intelligence (Bahir Dar University)</li>
                 <li>Programming in C++ (Bahir Dar University)</li>
                 <li>Computer Organization and Architecture (Bahir Dar University)</li>
                 </ul>
-                <h4>Graduate</h4>
+                <h4>Graduate (MSc)</h4>
                 <ul>
                 <li>Deep Learning &amp; Computer Vision (Wollo University, online)</li>
                 <li>Machine Learning (Bahir Dar University)</li>
-                </ul>
-                <ul>
-                <li><strong>Thesis Supervision:</strong> Machine Learning, Deep Learning, and Data Science projects, </li>
                 </ul>
             </td>
         </tr>
