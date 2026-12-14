@@ -183,13 +183,13 @@ Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">
                 An interactive multimodal AI system that retrieves relevant temporal segments from videos using natural-language queries. The system integrates LLM-based query enrichment with video–text understanding for moment retrieval.<br>
                 <em>Multimodal AI · LLMs · Video Understanding · Temporal Grounding</em> · Demo: to be released</p>
 
-                <p><strong>Video Summarisation and Automated Clip Generation</strong> <em>(media application)</em><br>
+                <p><strong>Video Summarisation and Automated Clip Generation</strong><br>
                 Deep learning framework that turns raw news footage into short clips and summaries of selectable length, with automatic edit decision lists (EDLs), a GUI and a REST API.<br>
                 <em>Video Understanding · Generative Models (GAN) · Attention · Contrastive Learning</em> · <a href="https://github.com/AdaneNT/AI-Video-Clipping-" target="_blank">[Code]</a></p>
 
-                <p><strong>Machine Learning–Based Gait Analysis Toolkit</strong> <em>(healthcare application)</em><br>
+                <p><strong>Machine Learning–Based Gait Analysis Toolkit</strong><br>
                 Machine learning module that recognises daily activities (walking, jogging, stairs, sitting, standing) from wearable accelerometer data, packaged as Docker containers with a REST API in the ALAMEDA AI toolkit.<br>
-                <em>Machine Learning · Activity Recognition · Docker · REST APIs</em> · <a href="https://alameda.catalink.eu/ga_ntnu.html" target="_blank">[Toolkit website]</a></p>
+                <em>Machine Learning · Activity Recognition · Docker · REST APIs</em> · <a href="https://alameda.catalink.eu/index.html" target="_blank">[Toolkit website]</a></p>
 
                <hr>
                <h3 id="publications">Selected Publications</h3>
