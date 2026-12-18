@@ -197,7 +197,7 @@ I am an AI and Machine Learning Researcher with a Ph.D. in <a href="https://dott
 </p>
 
 <p style="text-align: justify;">
-Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">SFI MediaFutures</a> (University of Bergen, Norway). I have developed and deployed AI systems in research projects funded by the EU and the Research Council of Norway, working with industry partners and international research teams. My experience covers the full pipeline, from data collection and AI model development to validation and cloud deployment.
+I am currently a postdoctoral researcher at <a href="https://mediafutures.no/">SFI MediaFutures</a> (University of Bergen, Norway). Across projects funded by the EU and the Research Council of Norway, I have developed and deployed AI systems with industry partners and international research teams, covering the full pipeline from data collection and model development to validation and cloud deployment.
 </p>
 
 
