@@ -205,7 +205,7 @@ I am currently a postdoctoral researcher at <a href="https://mediafutures.no/">S
                 <h3 id="projects">Research</h3>
 
                 <p><strong>MediaFutures — Multimodal AI for Media</strong><br>
-                Developed multimodal AI pipelines for LLM-enhanced video temporal grounding, video summarisation and automated content production, in collaboration with industry partners.<br>
+                Developed multimodal AI pipelines for LLM-enhanced video temporal grounding, video summarisation and automated content production, in collaboration with industry.<br>
                 <em>Multimodal AI · LLMs · Generative AI · Computer Vision</em> · <a href="https://mediafutures.no/" target="_blank">[Project website]</a></p>
 
                 <p><strong>ALAMEDA — AI for Healthcare</strong><br>
@@ -241,87 +241,75 @@ I am currently a postdoctoral researcher at <a href="https://mediafutures.no/">S
                 <ul>
 
                 <li>
-                <strong>A. N. Tarekegn</strong>, A. L. Opdahl, F. Rabbi, B. Tessem (2027).<br>
-                <strong>Query-Aware Progressive Multimodal Refinement for Moment Retrieval and Highlight Detection.</strong><br>
-                <em>International Conference on Multimedia Modeling (MMM 2027)</em>. Accepted.
+                  <strong>A. N. Tarekegn</strong>, A. L. Opdahl, F. Rabbi, B. Tessem (2027).<br>
+                  <strong>Query-Aware Progressive Multimodal Refinement for Moment Retrieval and Highlight Detection</strong><br>
+                  <em>International Conference on Multimedia Modeling (MMM 2027)</em>. Accepted.
                 </li>
 
                 <li>
-                <strong>A. N. Tarekegn et al. (2026).</strong><br>
-                <strong>Multimodal Video Summarization with Mamba and Bayesian Approach.</strong><br>
-                <em>32nd International Conference on Multimedia Modeling (MMM2026), Lecture Notes in Computer Science, vol 16412. Springer, 
-                Singapore. https://doi.org/10.1007/978-981-95-6950-2_39.</em>
-               <!-- <a href="https://mmm2026.cz/">[Paper]</a> -->
-               <!-- <a href="https://github.com/AdaneNT/AI-Video-Clipping-">[Code]</a> -->
+                  <strong>A. N. Tarekegn</strong> et al. (2026).<br>
+                  <strong>Multimodal Video Summarization with Mamba and Bayesian Approach</strong><br>
+                  <em>32nd International Conference on Multimedia Modeling (MMM 2026)</em>, LNCS vol. 16412, Springer.<br>
+                  <a href="https://doi.org/10.1007/978-981-95-6950-2_39" target="_blank">[Paper]</a>
+                </li>
 
-               </li>
-              
-                 <li>
+                <li>
                   <strong>A. N. Tarekegn</strong>, F. Rabbi, L. Steskal, B. Tessem (2025).<br>
                   <strong>Automated News Clip Generation via Robust Video Summarization</strong><br>
-                  In <em>Proceedings of the 37th IEEE International Conference on Tools with Artificial Intelligence (ICTAI)</em>,  
-                  Athens, Greece, 03–05 November 2025.<br>
-                  DOI: 10.1109/ICTAI66417.2025.00103.<br>
-                  </li>
+                  <em>37th IEEE International Conference on Tools with Artificial Intelligence (ICTAI 2025)</em>, Athens, Greece.<br>
+                  <a href="https://doi.org/10.1109/ICTAI66417.2025.00103" target="_blank">[Paper]</a>
+                </li>
 
-              <li>
-                <strong>A. N. Tarekegn</strong>, B. Tessem, F. Rabbi (2025).<br> <strong>A New Cluster Validation Index Based on Stability Analysis</strong><br>
-                In <em>Proceedings of the 14th International Conference on Pattern Recognition Applications and Methods – ICPRAM</em>,  
-                ISBN 978-989-758-730-6; ISSN 2184-4313, SciTePress, pages 377–384.<br>
-                <a href="https://doi.org/10.5220/0013309100003905" target="_blank">[Paper]</a>
-                <a href="https://github.com/AdaneNT/cluster-validity-csai" target="_blank">[Code]</a>
-                <a href="https://pypi.org/project/cluster-validity-csai/" target="_blank">[PyPI]</a>
-              </li>
-                
                 <li>
-              <strong>A. N. Tarekegn</strong>, M. Sajjad, F. Alaya Cheikh, M. Ullah, K. Muhammad (2023), <strong>Efficient Human Gait Activity Recognition 
-               Based on Sensor Fusion and Intelligent Stacking Framework</strong><br>
-                    <strong><em>IEEE Sensors Journal</em></strong>, 23(22), 28355–28369<br>
-                    <a href="https://doi.org/10.1109/JSEN.2023.3319353" target="_blank">[Paper]</a> <a href="https://github.com/AdaneNT/Ensemble-Deep-Learning-" target="_blank">[Code]</a>
-                  </li>
-           
-                  <li>
-                    <strong>A. N. Tarekegn</strong>, Mario Giacobini, Krzysztof Michalak (2021).<br> <strong>A Review of Methods for Imbalanced Multi‑Label Classification</strong><br>
-                    <em>Pattern Recognition</em>, Volume 118, 2021, Article 107965, ISSN 0031-3203.<br>
-                    <a href="https://doi.org/10.1016/j.patcog.2021.107965" target="_blank">[Paper]</a>
-                  </li>
+                  <strong>A. N. Tarekegn</strong>, B. Tessem, F. Rabbi (2025).<br>
+                  <strong>A New Cluster Validation Index Based on Stability Analysis</strong><br>
+                  <em>14th International Conference on Pattern Recognition Applications and Methods (ICPRAM 2025)</em>, pp. 377–384.<br>
+                  <a href="https://doi.org/10.5220/0013309100003905" target="_blank">[Paper]</a> <a href="https://github.com/AdaneNT/cluster-validity-csai" target="_blank">[Code]</a> <a href="https://pypi.org/project/cluster-validity-csai/" target="_blank">[PyPI]</a>
+                </li>
 
-                
-                  <li>
-                    M. Munsif, M. Sajjad, M. Ullah, <strong>A. N. Tarekegn</strong>, F. A. Cheikh, P. Tsakanikas (2024), <strong>Optimized Efficient Attention‑Based Network for Facial Expressions Analysis in Neurological Health Care</strong><br>
-                    <strong><em>Comput. Biol. Med.</em></strong><br>
-                    <a href="https://doi.org/10.1016/j.compbiomed.2024.108822" target="_blank">[Paper]</a> <a href="https://github.com/munsif200/Neurological-Health-Care" target="_blank">[Code]</a>
-                  </li>
-                
-                  <li>
-                    <strong>A. N. Tarekegn</strong>, K. Michalak, G. Costa, F. Ricceri, M. Giacobini (2024), <strong>Predicting Multiple Outcomes Associated with Frailty Based on Imbalanced Multi‑Label Classification</strong><br>
-                    <strong><em>J. Healthc. Inform. Res.</em></strong>, 8, 594–618<br>
-                    <a href="https://doi.org/10.1007/s41666-024-00173-6" target="_blank">[Paper]</a>
-                  </li>
-                
-                  <li>
-                    <strong>A. N. Tarekegn</strong>, M. Ullah, F. A. Cheikh, M. Sajjad (2023), <strong>Enhancing Human Activity Recognition Through Sensor Fusion and Hybrid Deep Learning Model</strong><br>
-                    <strong><em>ICASSPW</em></strong> – IEEE Int. Conf. on Acoustics, Speech, and Signal Processing Workshops<br>
-                    <a href="https://doi.org/10.1109/ICASSPW59220.2023.10193698" target="_blank">[Paper]</a> <a href="https://github.com/AdaneNT/Wearable-Sensor-Data-Analysis-" target="_blank">[Code]</a>
-                  </li>
-                
-                  <li>
-                    <strong>A. N. Tarekegn</strong>, F. A. Cheikh, M. Ullah, E. T. Sollesnes (2023), <strong>Underwater Object Detection Using Image Enhancement and Deep Learning Models</strong><br>
-                    <strong><em>EUVIP</em></strong> – Eur. Workshop on Visual Information Processing<br>
-                    <a href="https://doi.org/10.1109/EUVIP58404.2023.10323047" target="_blank">[Paper]</a> <a href="https://github.com/AdaneNT/Underwater-Object-Detection-" target="_blank">[Code]</a>
-                  </li>
-                
-                  <li>
-                    Y. Taifour, H. Afridi, <strong>A. N. Tarekegn</strong>, M. Ullah (2023), <strong>Self‑Supervised Animal Detection in Indoor Environment</strong><br> <strong><em>IPTA</em></strong> – Int. Conf. on Image Processing Theory, Tools and Applications<br>
-                    <a href="https://doi.org/10.1109/IPTA58262.2023.10336270" target="_blank">[Paper]</a>
-                  </li>
-                
-                  <li>
-                    <strong>A. N. Tarekegn</strong>, F. Ricceri, G. Costa, E. Ferracin, M. Giacobini (2020), <strong>Predictive Modeling for Frailty Conditions in Elderly People: Machine Learning Approaches</strong><br>
-                    <strong><em>JMIR Med. Inform.</em></strong>, 8(6):e16678<br>
-                    <a href="https://doi.org/10.2196/16678" target="_blank">[Paper]</a> <a href="https://medinform.jmir.org/2020/6/e16678/" target="_blank">[Code]</a>
-                  </li>
+                <li>
+                  M. Munsif, M. Sajjad, M. Ullah, <strong>A. N. Tarekegn</strong>, F. A. Cheikh, P. Tsakanikas (2024).<br>
+                  <strong>Optimized Efficient Attention‑Based Network for Facial Expressions Analysis in Neurological Health Care</strong><br>
+                  <em>Computers in Biology and Medicine</em>.<br>
+                  <a href="https://doi.org/10.1016/j.compbiomed.2024.108822" target="_blank">[Paper]</a> <a href="https://github.com/munsif200/Neurological-Health-Care" target="_blank">[Code]</a>
+                </li>
+
+                <li>
+                  <strong>A. N. Tarekegn</strong>, K. Michalak, G. Costa, F. Ricceri, M. Giacobini (2024).<br>
+                  <strong>Predicting Multiple Outcomes Associated with Frailty Based on Imbalanced Multi‑Label Classification</strong><br>
+                  <em>Journal of Healthcare Informatics Research</em>, 8, 594–618.<br>
+                  <a href="https://doi.org/10.1007/s41666-024-00173-6" target="_blank">[Paper]</a>
+                </li>
+
+                <li>
+                  <strong>A. N. Tarekegn</strong>, M. Sajjad, F. Alaya Cheikh, M. Ullah, K. Muhammad (2023).<br>
+                  <strong>Efficient Human Gait Activity Recognition Based on Sensor Fusion and Intelligent Stacking Framework</strong><br>
+                  <em>IEEE Sensors Journal</em>, 23(22), 28355–28369.<br>
+                  <a href="https://doi.org/10.1109/JSEN.2023.3319353" target="_blank">[Paper]</a> <a href="https://github.com/AdaneNT/Ensemble-Deep-Learning-" target="_blank">[Code]</a>
+                </li>
+
+                <li>
+                  <strong>A. N. Tarekegn</strong>, F. A. Cheikh, M. Ullah, E. T. Sollesnes (2023).<br>
+                  <strong>Underwater Object Detection Using Image Enhancement and Deep Learning Models</strong><br>
+                  <em>European Workshop on Visual Information Processing (EUVIP 2023)</em>, Gjøvik, Norway.<br>
+                  <a href="https://doi.org/10.1109/EUVIP58404.2023.10323047" target="_blank">[Paper]</a> <a href="https://github.com/AdaneNT/Underwater-Object-Detection-" target="_blank">[Code]</a>
+                </li>
+
+                <li>
+                  <strong>A. N. Tarekegn</strong>, M. Giacobini, K. Michalak (2021).<br>
+                  <strong>A Review of Methods for Imbalanced Multi‑Label Classification</strong><br>
+                  <em>Pattern Recognition</em>, 118, 107965.<br>
+                  <a href="https://doi.org/10.1016/j.patcog.2021.107965" target="_blank">[Paper]</a>
+                </li>
+
+                <li>
+                  <strong>A. N. Tarekegn</strong>, F. Ricceri, G. Costa, E. Ferracin, M. Giacobini (2020).<br>
+                  <strong>Predictive Modeling for Frailty Conditions in Elderly People: Machine Learning Approaches</strong><br>
+                  <em>JMIR Medical Informatics</em>, 8(6):e16678.<br>
+                  <a href="https://doi.org/10.2196/16678" target="_blank">[Paper]</a> <a href="https://medinform.jmir.org/2020/6/e16678/" target="_blank">[Code]</a>
+                </li>
                 </ul>
+                <p>Full list on <a href="https://scholar.google.com/citations?user=HE0_5twAAAAJ&hl=en" target="_blank">Google Scholar</a>.</p>
 
                 <hr>
 
