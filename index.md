@@ -36,10 +36,17 @@
     body, header, nav, td, li, p { font-family: 'Inter', Arial, sans-serif !important; }
     html { scroll-padding-top: 80px; }
     header { position: sticky; top: 0; z-index: 10; }
-    body > table { max-width: 1100px; margin: 36px auto 60px; border-collapse: collapse; }
-    td { line-height: 1.65; font-size: 16px; }
-    body > table td:last-child { padding-right: 24px; }
-    body > table td:first-child { padding-left: 16px; }
+    table { max-width: 1100px; margin: 36px auto 60px; border-collapse: collapse; }
+    /* Override GitHub Pages default theme (borders, stripes, narrow width) */
+    .container-lg { max-width: 1140px !important; }
+    .markdown-body { max-width: none !important; }
+    table, table tr, table td, table th { border: none !important; background: transparent !important; }
+    table { display: table !important; width: 100% !important; overflow: visible !important; }
+    td img { background-color: transparent !important; }
+    .markdown-body td a { color: #1d4e89; }
+    td { line-height: 1.65; font-size: 16px; vertical-align: top; }
+    table td:last-child { padding-right: 24px; }
+    table td:first-child { padding-left: 16px; }
     a { color: #1d4e89; text-underline-offset: 3px; }
     a:hover { color: #0f2f57; }
     hr { display: none; }
@@ -64,11 +71,11 @@
     @media (max-width: 600px) {
       header { position: static; flex-wrap: wrap; padding: 14px 18px !important; }
       header > div:first-child { margin-right: 0 !important; margin-bottom: 8px; width: 100%; }
-      body > table, body > table tbody, body > table tr, body > table td { display: block; width: 100% !important; }
-      body > table { margin-top: 20px; }
-      body > table td { padding: 0 18px !important; box-sizing: border-box; }
+      table, table tbody, table tr, table td { display: block !important; width: 100% !important; }
+      table { margin-top: 20px; }
+      table td { padding: 0 18px !important; box-sizing: border-box; }
       td p { text-align: left !important; }
-      body > table td:first-child { margin-bottom: 28px; }
+      table td:first-child { margin-bottom: 28px; }
     }
   </style>
 
@@ -193,7 +200,7 @@
     <td valign="top" style="padding-left: 40px;">
 <h3 id="about">About me</h3>
 <p style="text-align: justify;">
-I am an AI and Machine Learning Researcher with a Ph.D. in <a href="https://dottorato-mds.campusnet.unito.it/do/home.pl">Modeling and Data Science</a> from the University of Torino, Italy, and experience in developing end-to-end AI solutions that bridge the gap between research and real-world applications. My expertise spans machine learning, deep learning, generative AI, LLMs, multimodal learning and computer vision, with applications in healthcare and media.
+I am an AI and Machine Learning Researcher with a Ph.D. in <a href="https://dottorato-mds.campusnet.unito.it/do/home.pl">Modeling and Data Science</a> from the University of Torino, Italy. My expertise spans machine learning, deep learning, generative AI, LLMs, multimodal learning and computer vision, with applications in healthcare and media.
 </p>
 
 <p style="text-align: justify;">
