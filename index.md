@@ -61,7 +61,8 @@
     .nav-menu a { padding: 6px 0; }
     header { flex-wrap: wrap; gap: 6px 0; }
     header > div:first-child { margin-right: 48px !important; }
-    header { justify-content: space-between !important; }
+    .nav-menu { flex: 1; justify-content: center; }
+    @media (max-width: 900px) { header > div:first-child { width: 100%; margin-right: 0 !important; } }
     .dropdown { outline: none; }
     .dropdown > a { display: block; }
     .dropdown:focus-within .dropdown-content { display: block; }
