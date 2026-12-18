@@ -27,6 +27,51 @@
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e128eeb648734b2890e4289863d29873"}'></script>
 <!-- End Cloudflare Web Analytics -->
 
+
+  <!-- Typography and layout improvements -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; color: #1f2328; background: #fff; }
+    body, header, nav, td, li, p { font-family: 'Inter', Arial, sans-serif !important; }
+    html { scroll-padding-top: 80px; }
+    header { position: sticky; top: 0; z-index: 10; }
+    body > table { max-width: 1100px; margin: 36px auto 60px; border-collapse: collapse; }
+    td { line-height: 1.65; font-size: 16px; }
+    body > table td:last-child { padding-right: 24px; }
+    body > table td:first-child { padding-left: 16px; }
+    a { color: #1d4e89; text-underline-offset: 3px; }
+    a:hover { color: #0f2f57; }
+    hr { display: none; }
+    h3 { font-size: 1.5em; font-weight: 700; color: #111; margin: 44px 0 16px; padding-bottom: 8px; border-bottom: 2px solid #e6e9ee; }
+    h3#about { margin-top: 0; }
+    h4 { font-size: 1.05em; font-weight: 600; color: #333; margin: 22px 0 8px; }
+    td > p { max-width: 80ch; }
+    h3#publications + ul { padding-left: 20px; }
+    h3#publications + ul li { margin-bottom: 18px; }
+    ul li { margin-bottom: 6px; }
+    td > li { list-style: none; justify-content: center; }
+    .nav-menu a { padding: 6px 0; }
+    header { flex-wrap: wrap; gap: 6px 0; }
+    header > div:first-child { margin-right: 48px !important; }
+    header { justify-content: space-between !important; }
+    .dropdown { outline: none; }
+    .dropdown > a { display: block; }
+    .dropdown:focus-within .dropdown-content { display: block; }
+    .dropdown-content { border-radius: 6px; padding: 6px 0; }
+    .dropdown-content a { padding: 8px 16px !important; }
+    .nav-menu a:hover { color: #1d4e89; }
+    @media (max-width: 600px) {
+      header { position: static; flex-wrap: wrap; padding: 14px 18px !important; }
+      header > div:first-child { margin-right: 0 !important; margin-bottom: 8px; width: 100%; }
+      body > table, body > table tbody, body > table tr, body > table td { display: block; width: 100% !important; }
+      body > table { margin-top: 20px; }
+      body > table td { padding: 0 18px !important; box-sizing: border-box; }
+      td p { text-align: left !important; }
+      body > table td:first-child { margin-bottom: 28px; }
+    }
+  </style>
+
 </head>
 
 <body>
@@ -85,13 +130,13 @@
   </div>
 
   <nav class="nav-menu">
-    <a href="#projects">Projects</a>
-    <a href="#software">Software &amp; Demos</a>
+    <a href="#projects">Research</a>
+    <a href="#software">Software</a>
     <a href="#publications">Publications</a>
 
     <!-- Community Service with Submenu -->
-    <div class="dropdown">
-      <a href="#">Community Service ▾</a>
+    <div class="dropdown" tabindex="0">
+      <a href="#" onclick="event.preventDefault()">Community Service ▾</a>
       <div class="dropdown-content">
         <a href="#reviewing">Reviewing</a>
         <a href="#talks">Talks</a>
@@ -116,7 +161,7 @@
           <div style="font-size: 12px; color: #666; margin-bottom: 15px;">Multimodal AI · Computer Vision · Generative AI</div>
 
             <li style="margin-bottom: 20px; display: flex; align-items: center;">
-              <img src="https://cdn-icons-png.flaticon.com/512/535/535239.png" alt="Location" style="height: 18px; width: 18px; margin-right: 8px; filter: grayscale(100%) brightness(0);">
+              <svg viewBox="0 0 24 24" width="18" height="18" style="margin-right: 8px; flex: none;" aria-label="Location"><path fill="#000" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
               <span style="color: black;">Bergen, Norway</span>
             </li>
 
@@ -157,7 +202,7 @@ Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">
 
 
                 <hr>
-                <h3 id="projects">Selected Research Projects</h3>
+                <h3 id="projects">Research</h3>
 
                 <p><strong>MediaFutures — Multimodal AI for Media</strong><br>
                 Developed multimodal AI pipelines for LLM-enhanced video temporal grounding, video summarisation and automated content production, in collaboration with industry partners.<br>
@@ -173,7 +218,7 @@ Currently, I am a postdoctoral researcher at <a href="https://mediafutures.no/">
 
 
                <hr>
-               <h3 id="software">Software &amp; Demos</h3>
+               <h3 id="software">Software</h3>
 
                 <p><strong>CSAI-M — Cluster Validation Python Package</strong> <em>(open source)</em><br>
                 Python package for clustering stability assessment and model selection: label-free cluster validation and cluster-count selection.<br>
